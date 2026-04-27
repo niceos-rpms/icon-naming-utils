@@ -1,0 +1,64 @@
+{
+  "actions": [],
+  "diff": {
+    "package": "icon-naming-utils",
+    "package_fields": {
+      "epoch": {
+        "changed": false,
+        "new": null,
+        "old": null
+      },
+      "evr": {
+        "changed": false,
+        "new": "0.8.90-1",
+        "old": "0.8.90-1"
+      },
+      "name": {
+        "changed": false,
+        "new": "icon-naming-utils",
+        "old": "icon-naming-utils"
+      },
+      "release": {
+        "changed": false,
+        "new": "1",
+        "old": "1"
+      },
+      "version": {
+        "changed": false,
+        "new": "0.8.90",
+        "old": "0.8.90"
+      }
+    },
+    "sources": {
+      "added": [],
+      "changed_same_name": [],
+      "kind_or_index_changed": [],
+      "new_total": 2,
+      "old_total": 2,
+      "removed": [],
+      "unchanged": [
+        "icon-naming-utils-0.8.7-paths.patch",
+        "icon-naming-utils-0.8.90.tar.bz2"
+      ]
+    },
+    "spec": {
+      "changed_vs_dst": false,
+      "changed_vs_lock": false,
+      "dst_sha256": "95973282e97616ff8c3237de7e575219839e4dbde0b3ca2fbd2d949c9f9f3675",
+      "exists_in_core": true,
+      "new_sha256": "95973282e97616ff8c3237de7e575219839e4dbde0b3ca2fbd2d949c9f9f3675",
+      "old_lock_sha256": "95973282e97616ff8c3237de7e575219839e4dbde0b3ca2fbd2d949c9f9f3675"
+    },
+    "spec_file": "icon-naming-utils.spec",
+    "status": "existing"
+  },
+  "dry_run": false,
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "mode": "update",
+  "package": "icon-naming-utils",
+  "run_id": "20260427T175349Z"
+}

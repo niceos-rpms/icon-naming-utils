@@ -1,0 +1,146 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "http://tango.freedesktop.org/Standard_Icon_Naming_Specification"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-2.0-only"
+          }
+        }
+      ],
+      "name": "icon-naming-utils",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "icon-naming-utils"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "0.8.90-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "95973282e97616ff8c3237de7e575219839e4dbde0b3ca2fbd2d949c9f9f3675"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "7c3d33961324ba02f1683cdfca61e10077013e92f100d1f7bc70b6d10d3188c9"
+        }
+      ],
+      "purl": "pkg:rpm/icon-naming-utils@0.8.90-1",
+      "type": "library",
+      "version": "0.8.90-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "b1378679df4485b4459f609a3304238b3e92d91e43744c47b70abbe690d883d5"
+        }
+      ],
+      "name": "icon-naming-utils-0.8.90.tar.bz2",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "http://tango.freedesktop.org/releases/icon-naming-utils-0.8.90.tar.bz2"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "icon-naming-utils-0.8.90.tar.bz2"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "03f25ce2554ffbd94fb0ce265b288af19f11639a611a2011e0ff8de1150e7bd9"
+        }
+      ],
+      "name": "icon-naming-utils-0.8.7-paths.patch",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Patch"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://src.fedoraproject.org/rpms/icon-naming-utils/raw/rawhide/f/icon-naming-utils-0.8.7-paths.patch"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "icon-naming-utils-0.8.7-paths.patch"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "http://tango.freedesktop.org/Standard_Icon_Naming_Specification"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-2.0-only"
+          }
+        }
+      ],
+      "name": "icon-naming-utils",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "icon-naming-utils"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "0.8.90-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "95973282e97616ff8c3237de7e575219839e4dbde0b3ca2fbd2d949c9f9f3675"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "7c3d33961324ba02f1683cdfca61e10077013e92f100d1f7bc70b6d10d3188c9"
+        }
+      ],
+      "purl": "pkg:rpm/icon-naming-utils@0.8.90-1",
+      "type": "library",
+      "version": "0.8.90-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}

@@ -1,0 +1,54 @@
+{
+  "counts": {
+    "patches": 1,
+    "sources": 1,
+    "total": 2
+  },
+  "items": [
+    {
+      "dst_name": "icon-naming-utils-0.8.90.tar.bz2",
+      "gost12": "ec58da4f2dfd0a98ceda6436f14f427eda00dd5fa092d0b6c9f1be12a5c6ab81",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "icon-naming-utils-0.8.90.tar.bz2",
+      "remote_url": "http://tango.freedesktop.org/releases/icon-naming-utils-0.8.90.tar.bz2",
+      "sha256": "b1378679df4485b4459f609a3304238b3e92d91e43744c47b70abbe690d883d5",
+      "size": 58836,
+      "token": "http://tango.freedesktop.org/releases/icon-naming-utils-0.8.90.tar.bz2",
+      "wanted": "icon-naming-utils-0.8.90.tar.bz2"
+    },
+    {
+      "dst_name": "icon-naming-utils-0.8.7-paths.patch",
+      "gost12": "103af8ceae930db70bc5ea37efc0bb4bc5da7b8e5b28150d9e473f0d47c9bcac",
+      "index": 0,
+      "kind": "Patch",
+      "pool_path": "icon-naming-utils-0.8.7-paths.patch",
+      "remote_url": "https://src.fedoraproject.org/rpms/icon-naming-utils/raw/rawhide/f/icon-naming-utils-0.8.7-paths.patch",
+      "sha256": "03f25ce2554ffbd94fb0ce265b288af19f11639a611a2011e0ff8de1150e7bd9",
+      "size": 1463,
+      "token": "https://src.fedoraproject.org/rpms/icon-naming-utils/raw/rawhide/f/icon-naming-utils-0.8.7-paths.patch",
+      "wanted": "icon-naming-utils-0.8.7-paths.patch"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "icon-naming-utils",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "0.8.90-1",
+    "name": "icon-naming-utils",
+    "release": "1",
+    "version": "0.8.90"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "icon-naming-utils.spec",
+    "gost12": "9d1c17b872a77f10ecb33ac5b1b870b0b79d5115b1b6b64eb8e37ceb73ed2c9a",
+    "preprocessed_sha256": "61b57ee913703092927d3bdf38ba1d5b3628273e8952a1ff2f4d3e794c8749db",
+    "sha256": "95973282e97616ff8c3237de7e575219839e4dbde0b3ca2fbd2d949c9f9f3675"
+  }
+}
